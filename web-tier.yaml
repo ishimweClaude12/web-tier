@@ -38,7 +38,7 @@ Parameters:
 
   InstanceType:
     Type: String
-    Default: t3.micro
+    Default: t2.micro
     AllowedValues: [t2.micro, t3.micro]
     Description: EC2 instance size. t2.micro keeps costs low for the demo.
 
