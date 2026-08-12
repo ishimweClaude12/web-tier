@@ -1,4 +1,3 @@
 template-file-path: web-tier.yaml
-tags:
-  project: web-tier
-  ManagedBy: git-sync
+parameters: {}
+tags: {}
